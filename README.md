@@ -1,5 +1,5 @@
 # About Me:
-🔭 I’m currently working on Full-stack projects and DSA<br>👯 I’m looking to collaborate on Full-stack or backend projects involving real-world system design problems.<br>🤝 I’m looking for help with Advanced system design, scalability patterns, and best practices for production-ready backend architectures.<br>🌱 I’m currently Deepening my knowledge of backend engineering, distributed systems concepts, and improving DSA.<br>⚡ I enjoy building systems that simulate real-world behavior rather than just happy-path demos.
+I’m a Software and AI Engineer focused on building practical full-stack, RAG and AI-powered applications. I work on backend systems, APIs, databases, and AI solutions that address real-world problems. I’m currently strengthening my skills in DSA, backend engineering, and LLM-based application development while exploring scalable and reliable ways to build software. I’m always interested in collaborating on projects where I can learn, contribute, and turn ideas into useful systems.
 
 
 ## 🌐 Socials:
